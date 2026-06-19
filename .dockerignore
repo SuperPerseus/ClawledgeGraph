@@ -1,0 +1,11 @@
+.git
+.idea
+.venv
+__pycache__
+client/node_modules
+client/dist
+*.pyc
+.env
+dataset/
+logs/
+*.log

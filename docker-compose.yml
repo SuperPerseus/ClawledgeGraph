@@ -1,0 +1,17 @@
+services:
+  app:
+    build: .
+    ports:
+      - "8081:8081"
+    dns:
+      - 8.8.8.8
+      - 1.1.1.1
+    env_file:
+      - .env
+    volumes:
+      - ./dataset:/app/dataset
+      - app-logs:/app/src/logs
+    restart: unless-stopped
+
+volumes:
+  app-logs:

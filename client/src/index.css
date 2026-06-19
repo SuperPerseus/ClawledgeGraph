@@ -1,0 +1,221 @@
+/* ── Theme Tokens ──────────────────────────────────────────────── */
+:root,
+[data-theme='dark'] {
+  --bg-base:    #0e0e1a;
+  --bg-surface: #12121e;
+  --bg-raised:  #1a1a2e;
+  --bg-hover:   #1e1e2e;
+  --bg-input:   #1a1a2e;
+  --bg-graph:   #13131f;
+  --bg-code:    #0a0a14;
+  --border:     #2a2a3e;
+  --text-primary:   #e0e0e0;
+  --text-secondary: #888888;
+  --text-muted:     #555555;
+  --text-dim:       #999999;
+  --accent:         #4a6cf7;
+  --accent-glow:    rgba(74, 108, 247, 0.3);
+  --accent-tint:    rgba(74, 108, 247, 0.08);
+  --accent-muted:   #1e3a5f;
+  --accent-text:    #82aaff;
+  --danger:         #e74c3c;
+  --success:        #2ecc71;
+  --warning:        #f39c12;
+  --msg-ai-bg:      #1a1a2e;
+  --msg-ai-text:    #e0e0e0;
+  --code-bg:        #2a2a3e;
+  --code-text:      #c9d1d9;
+  --pre-bg:         #1e1e2e;
+  --table-border:   #2a2a3e;
+  --table-head-bg:  #1a1a2e;
+  --scrollbar-thumb: #3a3a5a;
+  --scrollbar-hover: #4f6ef7;
+}
+
+[data-theme='light'] {
+  --bg-base:    #f0f4ff;
+  --bg-surface: #ffffff;
+  --bg-raised:  #eaefff;
+  --bg-hover:   #dde4f8;
+  --bg-input:   #f5f7ff;
+  --bg-graph:   #f0f4ff;
+  --bg-code:    #f8faff;
+  --border:     #d0d8f0;
+  --text-primary:   #1a1a2e;
+  --text-secondary: #5a6080;
+  --text-muted:     #8890a8;
+  --text-dim:       #9aa0b8;
+  --accent:         #4a6cf7;
+  --accent-glow:    rgba(74, 108, 247, 0.2);
+  --accent-tint:    rgba(74, 108, 247, 0.06);
+  --accent-muted:   #d0dcf8;
+  --accent-text:    #3a5ce6;
+  --danger:         #dc2626;
+  --success:        #16a34a;
+  --warning:        #d97706;
+  --msg-ai-bg:      #f0f2f5;
+  --msg-ai-text:    #1a1a2e;
+  --code-bg:        #eaefff;
+  --code-text:      #383a42;
+  --pre-bg:         #f0f4ff;
+  --table-border:   #d0d8f0;
+  --table-head-bg:  #eaefff;
+  --scrollbar-thumb: #c0c8e0;
+  --scrollbar-hover: #4a6cf7;
+}
+
+/* ── Reset ─────────────────────────────────────────────────────── */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  background: var(--bg-base);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  transition: background 0.2s, color 0.2s;
+}
+
+#root {
+  width: 100%;
+  height: 100vh;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--scrollbar-thumb);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--scrollbar-hover);
+}
+
+/* ── Markdown ──────────────────────────────────────────────────── */
+.markdown-body {
+  font-size: 0.9rem;
+  line-height: 1.7;
+  color: var(--msg-ai-text);
+}
+
+.markdown-body p {
+  margin: 0 0 8px;
+}
+
+.markdown-body p:last-child {
+  margin-bottom: 0;
+}
+
+.markdown-body h1,
+.markdown-body h2,
+.markdown-body h3,
+.markdown-body h4 {
+  margin: 12px 0 6px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.markdown-body h1 { font-size: 1.3rem; }
+.markdown-body h2 { font-size: 1.15rem; }
+.markdown-body h3 { font-size: 1.05rem; }
+
+.markdown-body ul,
+.markdown-body ol {
+  padding-left: 20px;
+  margin: 6px 0;
+}
+
+.markdown-body li {
+  margin: 3px 0;
+}
+
+.markdown-body blockquote {
+  border-left: 3px solid var(--accent);
+  padding: 4px 12px;
+  margin: 8px 0;
+  color: var(--text-secondary);
+  background: var(--accent-tint);
+  border-radius: 0 6px 6px 0;
+}
+
+.markdown-body code {
+  font-family: 'Cascadia Code', 'Fira Code', Consolas, monospace;
+  font-size: 0.84rem;
+  background: var(--code-bg);
+  color: var(--code-text);
+  padding: 1px 5px;
+  border-radius: 4px;
+}
+
+.markdown-body pre {
+  margin: 8px 0;
+  border-radius: 8px;
+  overflow-x: auto;
+  background: var(--pre-bg) !important;
+}
+
+.markdown-body pre code {
+  display: block;
+  padding: 14px 16px;
+  background: transparent;
+  color: var(--text-primary);
+  font-size: 0.82rem;
+  line-height: 1.6;
+}
+
+.markdown-body table {
+  border-collapse: collapse;
+  margin: 8px 0;
+  width: 100%;
+  font-size: 0.84rem;
+}
+
+.markdown-body th,
+.markdown-body td {
+  border: 1px solid var(--table-border);
+  padding: 6px 10px;
+  text-align: left;
+}
+
+.markdown-body th {
+  background: var(--table-head-bg);
+  font-weight: 600;
+}
+
+.markdown-body hr {
+  border: none;
+  border-top: 1px solid var(--border);
+  margin: 12px 0;
+}
+
+.markdown-body a {
+  color: var(--accent-text);
+  text-decoration: none;
+}
+
+.markdown-body a:hover {
+  text-decoration: underline;
+}
+
+.markdown-body img {
+  max-width: 100%;
+  border-radius: 6px;
+}
+
+/* KaTeX */
+.katex-display {
+  margin: 8px 0 !important;
+  overflow-x: auto;
+}

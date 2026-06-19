@@ -1,0 +1,38 @@
+# Neo4j Python Driver
+neo4j>=5.0.0
+
+# HTTP requests for health checks
+requests>=2.31.0
+
+# Optional: Environment variable loading
+python-dotenv>=1.0.0
+
+# Optional: YAML configuration support
+pyyaml>=6.0.0
+
+# OpenAI Python SDK
+openai>=1.0.0
+
+# LangChain
+langchain>=0.2.0
+langchain-core>=0.2.0
+langchain-openai>=0.1.0
+
+# PostgreSQL Async Driver
+asyncpg>=0.29.0
+
+# pgvector 向量扩展支持
+pgvector>=0.3.0
+
+# Numerical computing (向量相似度计算)
+numpy>=1.24.0
+
+# Async HTTP Server (数据库检查工具 Web 服务)
+aiohttp>=3.9.0
+
+# 学习曲线可视化（self_hosted 自迭代模块）
+matplotlib>=3.8.0
+
+# 用户认证相关
+bcrypt>=4.0.0
+pyjwt>=2.8.0
